@@ -11,6 +11,7 @@
 [![CV](https://img.shields.io/badge/cv-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://selcukozdemir23.github.io/portfolio/M%C3%BC%C5%9FerrefSel%C3%A7uk%C3%96zdemirCV.pdf)
 [![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muserref-selcuk-ozdemir/)
 [![Medium](https://img.shields.io/badge/medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@muserrefselcuk)
+[![Blog — biryervar](https://img.shields.io/badge/blog-biryervar-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://biryervar-35ff23.gitlab.io/)
 [![GitLab](https://img.shields.io/badge/gitlab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/SelcukOzdemir23)
 [![Linktree](https://img.shields.io/badge/linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/muserrefselcukozdemir)
 [![Email](https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:selcuk.ozdemir2360@gmail.com)
