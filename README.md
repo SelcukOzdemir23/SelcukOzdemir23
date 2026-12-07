@@ -28,6 +28,12 @@ I graduated in software engineering in 2024 and spent two terms in Katowice, Pol
 
 A small selection of what I'm building. All open source on GitHub.
 
+### [LibreWake](https://github.com/SelcukOzdemir23/librewake)
+
+Alarm clock with no ads, no tracking and full offline operation. To silence the alarm you have to take a photo, walk a number of steps or solve a maths problem.
+
+`react native` `expo` `typescript` · [live site](https://selcukozdemir23.github.io/librewake/) · [github](https://github.com/SelcukOzdemir23/librewake)
+
 ### [AtaDey](https://github.com/SelcukOzdemir23/atadey)
 
 Game site built around Turkish idioms and proverbs from the TDK dictionary. Covered by Vitest tests and live.
