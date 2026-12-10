@@ -58,7 +58,7 @@ An independent, static catalogue of open-source apps that ship GitHub releases.
 
 Mobile app that calculates prayer times offline using the Diyanet method. Includes a live countdown, notifications, a home screen widget and a qibla compass.
 
-`react native` `typescript` `adhan` `kotlin` · [github](https://github.com/SelcukOzdemir23/KalkKil)
+`react native` `typescript` `adhan` `kotlin` · [live site](https://selcukozdemir23.github.io/KalkKil/) · [github](https://github.com/SelcukOzdemir23/KalkKil)
 
 ## GitHub
 
