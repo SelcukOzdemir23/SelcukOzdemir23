@@ -30,6 +30,12 @@ I graduated in software engineering in 2024 and spent two terms in Katowice, Pol
 
 A small selection of what I'm building. All open source on GitHub.
 
+### [Mihenk](https://github.com/SelcukOzdemir23/mihenk)
+
+Android app that tracks gold and foreign currency savings in your own measure — lira, dollars, euros or grams of gold — and shows whether they really beat inflation. No account, no tracking, everything stays on the phone.
+
+`react native` `expo` `typescript` `sqlite` · [live site](https://selcukozdemir23.github.io/mihenk/) · [github](https://github.com/SelcukOzdemir23/mihenk)
+
 ### [LibreWake](https://github.com/SelcukOzdemir23/librewake)
 
 Alarm clock with no ads, no tracking and full offline operation. To silence the alarm you have to take a photo, walk a number of steps or solve a maths problem.
