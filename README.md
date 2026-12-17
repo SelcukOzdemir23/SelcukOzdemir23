@@ -16,6 +16,8 @@
 [![Blog — biryervar](https://img.shields.io/badge/blog-biryervar-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://biryervar-35ff23.gitlab.io/)
 [![GitLab](https://img.shields.io/badge/gitlab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/SelcukOzdemir23)
 [![Linktree](https://img.shields.io/badge/linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/muserrefselcukozdemir)
+[![Mastodon](https://img.shields.io/badge/mastodon-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@trifon23)
+[![Pixelfed](https://img.shields.io/badge/pixelfed-6366F1?style=flat-square&logo=pixelfed&logoColor=white)](https://pixelfed.social/@trifon23)
 [![Email](https://img.shields.io/badge/email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:selcuk.ozdemir2360@gmail.com)
 
 </div>
